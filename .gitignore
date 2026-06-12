@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+*.log
+dist/
+
+# Price-tracker history output
+*.csv
+price-history.csv
+
+# Alert de-dup state (written next to the CSV by track.ts)
+*.alert.json
+
+run.sh

@@ -1,0 +1,10 @@
+{
+  "from": "BKK",
+  "to": "PVG",
+  "date": "2026-09-03",
+  "return": "2026-09-08",
+  "direct": true,
+  "airlines": ["China Eastern", "Thai Airways"],
+  "currency": "THB",
+  "sort": "price"
+}
